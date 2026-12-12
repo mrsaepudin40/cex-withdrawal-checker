@@ -1,0 +1,40 @@
+{
+  "asset": "XRP",
+  "exchange_name": "ExampleEx",
+  "score": 35,
+  "verdict": "DO NOT WITHDRAW",
+  "amount_usd": 50.0,
+  "withdrawal_fee_usd": 2.0,
+  "fee_pct_of_amount": 4.0,
+  "net_received_usd": 48.0,
+  "estimated_minutes": 90.0,
+  "urgency_minutes": 60.0,
+  "daily_limit_remaining_usd": 5000.0,
+  "limit_usage_pct": 1.0,
+  "hard_blockers": [
+    "Selected withdrawal network does not match the destination network \u2014 funds sent on the wrong network may be unrecoverable.",
+    "Destination requires a memo/tag/destination tag and none was provided \u2014 the deposit may not be credited."
+  ],
+  "deductions": [
+    {
+      "points": -25,
+      "code": "fee_high",
+      "message": "Fee is 4.00% of the amount."
+    },
+    {
+      "points": -20,
+      "code": "address_unverified",
+      "message": "Destination address is not verified/allowlisted \u2014 re-check every character and consider allowlisting first."
+    },
+    {
+      "points": -20,
+      "code": "too_slow",
+      "message": "Estimated 90 min exceeds your 60 min deadline."
+    }
+  ],
+  "unknown_facts": [
+    "cheaper_network_name",
+    "cheaper_network_fee_usd"
+  ],
+  "note": "Checker only scores the supplied snapshot. It never withdraws, and fees/limits/suspension status must be re-read live on the exchange before sending."
+}

@@ -1,0 +1,18 @@
+{
+  "asset": "USDT",
+  "exchange_name": "ExampleEx",
+  "score": 100,
+  "verdict": "WITHDRAW NOW",
+  "amount_usd": 500.0,
+  "withdrawal_fee_usd": 1.0,
+  "fee_pct_of_amount": 0.2,
+  "net_received_usd": 499.0,
+  "estimated_minutes": 10.0,
+  "urgency_minutes": 1440.0,
+  "daily_limit_remaining_usd": 10000.0,
+  "limit_usage_pct": 5.0,
+  "hard_blockers": [],
+  "deductions": [],
+  "unknown_facts": [],
+  "note": "Checker only scores the supplied snapshot. It never withdraws, and fees/limits/suspension status must be re-read live on the exchange before sending."
+}
